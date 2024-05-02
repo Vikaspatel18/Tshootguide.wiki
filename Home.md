@@ -3,7 +3,7 @@
 ## Table of Contents
 
 ### Email Issues
-- [Email Forwarding in Microsoft Exchange](Email Forwarding in Microsoft Exchange)
+- [Email Forwarding in Microsoft Exchange](Email-Forwarding-in-MS-Exchange)
 - [Creating a Shared Mailbox in Exchange](#)
 - _More issues can be added here as they arise._
 
