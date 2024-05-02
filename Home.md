@@ -4,11 +4,11 @@
 
 ### Email Issues
 - [Email Forwarding in Microsoft Exchange](Email-Forwarding-in-MS-Exchange)
-- [Creating a Shared Mailbox in Exchange](#)
+- [Creating a Shared Mailbox in Exchange](SHAREDMB)
 - _More issues can be added here as they arise._
 
 ### Microsoft Teams Issues
-- [Blocking a User on Microsoft Teams](#)
+- [Blocking a User on Microsoft Teams](TEAMS1)
 - [Teams Meeting Setup](#)
 - _More issues can be added here as they arise._
 
