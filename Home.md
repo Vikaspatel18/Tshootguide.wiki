@@ -19,57 +19,36 @@
 
 ### Software Installation
 - [Publishing Zoom App for the Company on Office 365](#)
-- [Setting Up SQL Server Management Studio](#)
+- [Setting Up SQL Server Management Studio](SSMS)
 - _More issues can be added here as they arise._
 
 ### Active Directory and User Management
 
-- [Restoring Deleted Helpdesk Account in Active Directory](#)
+- [Restoring Deleted Helpdesk Account in Active Directory](HELPDESKRESTORE)
     - Re-enable and restore deleted helpdesk account.
-- [Reinstating Employee's Account](#)
+- [Reinstating Employee's Account](REINSTATEAC)
     - Re-enable account and reset password for returning employee.
-- [New Hire Setup](#)
+- [New Hire Setup](NEWHIRE)
     - Setup user account, email, and network resources for a new employee.
-- [Computer has fallen off the domain](#)
+- [Computer has fallen off the domain](DOMAINFALLEN)
     - Re-establish domain trust and network connectivity for a user's workstation.
 
 ### Document and Application Security
 
-- [Encrypting Documents with a Password](#)
+- [Encrypting Documents with a Password](ENCDOC)
     - Secure document with password protection using Microsoft Word or alternative tools.
-- [Adobe Hyperlink Issue](#)
+- [Adobe Hyperlink Issue](HYPERLINKADOBE)
     - Adjust Adobe Reader settings to allow hyperlink functionality.
 
 ## Email and Communication Tools
 
-- **Setting Up Out of Office Replies**
+- [Setting Up Out of Office Replies](OUTOFREPLY)
     - Configure automatic email replies for an employee on vacation.
-- **Email Forwarding After Employee Departure**
+- [Email Forwarding After Employee Departure](EMPDEPARTURE)
     - Set up email forwarding for a departed employee's account.
-- **Creating Mail Contacts and Adding to Distribution Groups**
+- [Creating Mail Contacts and Adding to Distribution Groups](DISTRILIST)
     - Create a mail contact and add to IT support distribution group.
 
-## Meeting and Team Collaboration
-
-- **Zoom Delegation for Meeting Scheduling**
-    - Set up permissions for a user to schedule Zoom meetings on behalf of another.
-- **Teams Meeting Setup**
-    - Configuration and testing of Microsoft Teams for effective team meetings.
-
 ## Software Installation and Management
-
-- **Installing Fonts on a User's Computer**
-    - Download and install specific fonts for a user without admin rights.
-- **Publishing Zoom App for the Company on Office 365**
-    - Deploy and manage Zoom app across the organization via Office 365.
-- **Setting Up SQL Server Management Studio**
-    - Install and configure SQL Server Management Studio for database management tasks.
-- **Adobe Creative Cloud Installation**
+- [Adobe Creative Cloud Installation](CCLB)
     - Install and configure Adobe Creative Cloud suite for a new employee in the sales department.
-
-## Hardware and Device Setup
-
-- **Setting Up Company Email on a User's Phone**
-    - Configure corporate email access on an employee's mobile device.
-- **Mobile Device Security Policies**
-    - Implement and enforce security policies for mobile device usage within the company.
