@@ -22,22 +22,22 @@
 - [Setting Up SQL Server Management Studio](#)
 - _More issues can be added here as they arise._
 
-## Active Directory and User Management
+### Active Directory and User Management
 
-- **Restoring Deleted Helpdesk Account in Active Directory**
+- [Restoring Deleted Helpdesk Account in Active Directory](#)
     - Re-enable and restore deleted helpdesk account.
-- **Reinstating Employee's Account**
+- [Reinstating Employee's Account](#)
     - Re-enable account and reset password for returning employee.
-- **New Hire Setup**
+- [New Hire Setup](#)
     - Setup user account, email, and network resources for a new employee.
-- **Computer has fallen off the domain**
+- [Computer has fallen off the domain](#)
     - Re-establish domain trust and network connectivity for a user's workstation.
 
-## Document and Application Security
+### Document and Application Security
 
-- **Encrypting Documents with a Password**
+- [Encrypting Documents with a Password](#)
     - Secure document with password protection using Microsoft Word or alternative tools.
-- **Adobe Hyperlink Issue**
+- [Adobe Hyperlink Issue](#)
     - Adjust Adobe Reader settings to allow hyperlink functionality.
 
 ## Email and Communication Tools
